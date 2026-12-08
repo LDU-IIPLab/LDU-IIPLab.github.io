@@ -17,7 +17,13 @@ publication_types:
 publication: '*IEEE Transactions on Circuits and Systems for Video Technology*'
 doi: 10.1109/TCSVT.2026.3744333
 tags:
-- Modeling;Image retrieval;Learning (artificial intelligence);Training;Visualization;Modules
-  (abstract algebra);Educational institutions;Codes;Computers;Representation learning;Fine-grained
-  image retrieval;hash learning;cooperative information;food computing
+- Food Computing
+- Fine-grained Image Retrieval
+- Image Retrieval
+- Representation Learning
+- Hash Learning
+- Cooperative Information
+- Modeling
+- Visualization
+- Training
 ---
