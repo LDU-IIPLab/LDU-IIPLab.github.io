@@ -17,6 +17,7 @@ https://vscode.dev/github/LDU-IIPLab/LDU-IIPLab.github.io?vscode-lang=zh-cn
 3. 检查文件夹中的 `index.md` 文件，修改其中的内容：
     - 修改 `authors` 中的中文姓名为其对应的英文姓名以实现作者主页对应。
     - 修正 `date` 字段为正确的发表时间
+    - 修正 `tags` 字段为恰当的标签
     - 已正式发表的论文应添加 `doi` 字段
     - 如果论文公开了源代码，应添加 `url_code` 字段，指向源代码仓库（可参照  [`content/publication/sheng-2024-lightweight/index.md`](content/publication/sheng-2024-lightweight/index.md) 修改）。
     - 如果论文公开了数据集，应添加 `url_dataset` 字段，指向数据集。
